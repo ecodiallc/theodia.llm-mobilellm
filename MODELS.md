@@ -17,11 +17,8 @@ Alternatives to the current **MobileLLM 1B Q8_0** (~1.11 GB) for on-device phone
 
 ## Where to download (GGUF)
 
-- [MobileLLM-1B-GGUF (current source)](https://huggingface.co/pjh64/MobileLLM_1B-GGUF)
 - [Llama-3.2-1B-Instruct-GGUF](https://huggingface.co/unsloth/Llama-3.2-1B-Instruct-GGUF) / [3B](https://huggingface.co/unsloth/Llama-3.2-3B-Instruct-GGUF)
 - [Gemma-3-1B-IT-GGUF](https://huggingface.co/unsloth/gemma-3-1b-it-GGUF) / [4B](https://huggingface.co/unsloth/gemma-3-4b-it-GGUF)
-- [Qwen2.5-1.5B-Instruct-GGUF](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF)
-- [Qwen3-1.7B-GGUF](https://huggingface.co/Qwen/Qwen3-1.7B-GGUF)
 - [SmolLM2-1.7B-Instruct-GGUF](https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B-Instruct-GGUF)
 - [Phi-3.5-mini-instruct-GGUF](https://huggingface.co/bartowski/Phi-3.5-mini-instruct-GGUF)
 - [TinyLlama-1.1B-Chat-GGUF](https://huggingface.co/TheBloke/TinyLlama-1.1B-Chat-v1.0-GGUF)
