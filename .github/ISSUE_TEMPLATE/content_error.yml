@@ -1,0 +1,23 @@
+name: Content error
+description: Report a mistake in the text, metadata or an entry in this repository
+labels: ["bug"]
+body:
+  - type: input
+    id: resource
+    attributes:
+      label: Resource or file
+      description: Which file, entry or item is wrong?
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong?
+      description: Describe the error and, if you can, the correct value.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source (optional)
+      description: A link or reference that shows the correct value.
